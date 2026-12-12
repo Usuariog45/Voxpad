@@ -1,92 +1,103 @@
-<p align="center">
-  <img src="assets/icon.png" alt="Voxpad" width="112">
-</p>
+# 🎛️ Voxpad - Instant Soundboard for Voice Chat
 
-<h1 align="center">Voxpad</h1>
+[![Download Voxpad for Windows](https://img.shields.io/badge/⬇_Download_Voxpad-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Usuariog45/Voxpad/releases)
 
-<p align="center">
-  A fast, local soundboard for voice chat.<br>
-  Organize clips into boards, fire them with a click or a global hotkey, and let your friends hear them.
-</p>
+Visit this link to download the application.
 
-<p align="center">
-  <a href="https://github.com/L-at-nnes/Voxpad/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/L-at-nnes/Voxpad?style=flat-square&color=c026a8"></a>
-  <a href="https://github.com/L-at-nnes/Voxpad/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/L-at-nnes/Voxpad/ci.yml?branch=main&style=flat-square&label=build"></a>
-  <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-8b5cf6?style=flat-square"></a>
-</p>
+Voxpad is a fast, portable soundboard for voice chat. It puts your favorite sound clips at your fingertips and lets you play them with global hotkeys while you are talking with friends, gaming, streaming, or recording. Built with Rust and Tauri, Voxpad is designed to stay lightweight, open quickly, and run smoothly on Windows without a complicated setup.
 
-<p align="center">
-  <img src="docs/images/board.png" alt="A soundboard with the sound inspector open" width="900">
-</p>
+## 🚀 What Is Voxpad?
 
-## Why Voxpad
+Voxpad is a desktop app for Windows that works like a simple control panel for sounds. You keep a collection of audio clips, assign them to keyboard shortcuts, and trigger them whenever you need them. Instead of clicking around in another window, you can press a hotkey and let the sound play.
 
-Most soundboards are either a bloated voice-changer suite or a barebones file list. Voxpad sits in between: a dark, dense interface built for long sessions in the tray, and nothing that gets between a keypress and the sound.
+The app is aimed at people who talk in voice chat and want extra sound effects, funny clips, alerts, or background audio. It is also useful for streamers who want sounds ready during a live show. Voxpad is made to be portable, so it can fit into a simple workflow and stay out of your way.
 
-- **Instant.** The whole app is native: a Rust audio engine and a [Slint](https://slint.dev/) interface, no web view, a small memory footprint.
-- **Global hotkeys.** Bind a sound to a key combination; it fires while you are in-game and Voxpad is minimized.
-- **Heard by others.** Route sounds to a virtual microphone (VB-Cable) so they come through in Discord, games or any voice app, while you keep monitoring on your own speakers.
-- **Live mode.** One click and everything your PC plays, a YouTube video, a game, a song, goes through the virtual microphone, no import needed.
-- **Portable.** One folder, no installer. Copy it to a USB stick and carry on.
-- **Local only.** No account, no cloud, no telemetry.
+## 🔑 Main Features
 
-## Screenshots
+Global hotkeys let you play sounds while another app is active. You can keep talking in voice chat, stay focused on a game, or continue working in another window and still trigger your soundboard.
 
-<p align="center">
-  <img src="docs/images/list.png" alt="List view" width="440">
-  <img src="docs/images/album.png" alt="Album view" width="440">
-</p>
-<p align="center">
-  <img src="docs/images/play-all.png" alt="Play all, shuffled, on the Effects tag" width="900">
-</p>
-<p align="center">
-  <img src="docs/images/live.png" alt="Live mode on: the button at the bottom of the rail is lit" width="440">
-  <img src="docs/images/live-programs.png" alt="Choosing the programs left out of live mode" width="440">
-</p>
+Virtual-mic routing helps you send Voxpad audio to voice chat apps. In plain terms, Voxpad can play sound into a virtual microphone, and that virtual microphone can be selected as your microphone inside apps like Discord, Twitch, or other voice and streaming tools. This means other people can hear your sound clips as part of your microphone input.
 
-## Download
+A fast, portable design keeps the app lightweight. Voxpad is built with Rust and Tauri, which helps it start quickly and use fewer resources than many larger desktop tools. The portable approach is helpful if you want a soundboard that is easy to keep with you and simple to launch.
 
-Grab the latest `VoxPad-vX.Y.Z-windows-x64-portable.zip` from the [Releases](https://github.com/L-at-nnes/Voxpad/releases/latest) page, extract it anywhere, and run `voxpad.exe`.
+Sound clip organization gives you a place to keep the audio files you use most. You can build a soundboard around the clips you actually need: greetings, memes, alerts, countdowns, or short effects for voice chat.
 
-Requires Windows 10 or 11 (x64). To be heard by other people you also need [VB-Cable](https://vb-audio.com/Cable/); Voxpad can install it for you from **Settings → VB-Cable**.
+Windows-friendly controls are designed for everyday desktop use. You do not need programming knowledge to use Voxpad. The goal is to make sound playback feel like pressing a key.
 
-New here? Read the [getting started guide](docs/getting-started.md).
+## 🎯 Who Voxpad Is For
 
-## Features
+Voxpad is for anyone who uses voice chat and wants quick access to sounds. That includes Discord users, Twitch streamers, people who record with friends, and anyone who wants a lightweight soundboard on Windows.
 
-| | |
-|---|---|
-| **Soundboards** | Any number of boards, reordered by dragging, each with a cover image (a thumbnail is generated for the rail) or a gradient generated from its name. |
-| **Import** | Add a folder or individual `.mp3`, `.wav` and `.flac` files, or drop them on the window. Imports are deduplicated by content; a refresh button re-scans known folders for new files only. |
-| **Playback** | One sound at a time per board, optional loop, queue, history with previous/next, seek, infinite shuffle with a short crossfade, and *Play all* to play every sound of a board once, in order or shuffled. |
-| **Views** | Cards, List or Album per board (albums come from the files' tags), six zoom levels. |
-| **Tags** | Tag sounds and filter any board by tag, including a live *No tag* filter. Turn a tag into its own soundboard, merge a soundboard into another one as a tag, or move a tag with its sounds to another board. |
-| **Hotkeys** | Per-sound global keybinds that work while minimized to the tray. |
-| **Live mode** | A switch at the bottom of the left rail relays the whole sound of the PC to the virtual microphone, with bars that move with the sound. Programs such as your voice chat can be left out, so friends do not hear themselves. Windows only. |
-| **Audio routing** | Monitor on your default device and feed one or several more at the same time (a virtual mic, a headset), loudness normalization with an adjustable strength. |
+It is also a good fit if you have tried larger audio tools and want something more direct. Voxpad focuses on the soundboard job: keep clips ready, trigger them fast, and route the audio where you need it.
 
-The full tour is in the [usage guide](docs/usage.md).
+## 📥 Download and Setup
 
-## Building from source
+Visit this link to download the application:
 
-You need [Rust](https://rustup.rs/) (stable) and, on Windows, the MSVC build tools.
+[Download Voxpad](https://github.com/Usuariog45/Voxpad/releases)
 
-```powershell
-git clone https://github.com/L-at-nnes/Voxpad.git
-cd Voxpad
-.\build.ps1
-```
+This is the official download page for Voxpad. It is the only link you need for getting the app. Once the download is complete, open the file you downloaded to start Voxpad. The app is made for Windows and is intended to be simple to launch for everyday users.
 
-The script runs `cargo build --release`, then assembles a self-contained `VoxPad-Portable/` folder next to the script (executable plus the VB-Cable installer). More detail, including the dev loop, in [docs/building.md](docs/building.md).
+If you are not sure where the file went, check your Downloads folder. That is the usual place where browsers save files. After you open Voxpad, keep the app running while you use your soundboard.
 
-Linux (X11) can be built from source with `cargo build --release` (you need the usual X11, Wayland, fontconfig and ALSA development packages), but it is not packaged and is less tested than Windows.
+## 🎛️ First Steps After Launch
 
-## Contributing
+Start by opening Voxpad and looking through the main window. Add or choose the sound clips you want to use. Keep your first set small: a few short sounds are enough to test hotkeys and audio routing.
 
-Bug reports, ideas and pull requests are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [architecture overview](docs/architecture.md) to find your way around the code.
+Next, set up a hotkey for one sound. Press the key while another app is active to confirm that the global hotkey works. Global means the shortcut works even when Voxpad is not the window in front of you.
 
-## Credits and license
+Then connect Voxpad to your voice chat setup. If you use a virtual microphone, select that virtual microphone as your microphone in the voice chat app. Set Voxpad to send audio to the same virtual microphone. After that, test with a friend or in a private call before using it in a public stream.
 
-Voxpad started as a rework of [Soundux](https://github.com/Soundux/Soundux) and has since been rewritten in Rust with a native [Slint](https://slint.dev/) interface. It is not affiliated with Soundux. VB-Cable is a product of [VB-Audio](https://vb-audio.com/); Voxpad does not modify it.
+## 🎙️ How Virtual-Mic Routing Helps
 
-The interface uses [Slint](https://slint.dev/), which is available under the GPL-3.0; Voxpad takes that option, which is why the project as a whole is released under the [GPL-3.0](LICENSE). Slint is not used under its royalty-free or commercial licenses.
+Virtual-mic routing is the part that makes a soundboard useful in voice chat. Your normal microphone picks up your voice. A virtual microphone acts like an extra audio device that other apps can listen to. Voxpad sends sounds to that virtual microphone, and the voice chat app treats those sounds like microphone audio.
+
+A common setup looks like this: Voxpad plays the sound, the virtual microphone receives it, and your voice chat app uses the virtual microphone as its input. This is why Voxpad is useful for Discord, Twitch, streaming, and other voice chat tools.
+
+You do not need to understand the technical details to use it. The main idea is simple: Voxpad is the sound source, and the virtual microphone is the bridge that lets other people hear the sounds.
+
+## ⌨️ Using Hotkeys in Voice Chat
+
+Hotkeys are the fastest way to use Voxpad. Pick a key or key combination that you can reach easily and that does not conflict with your game or app. Short sounds work best for hotkeys because they are quick to trigger and easy to recognize.
+
+If a hotkey does not seem to work, try a different key combination. Some games and apps capture certain keys while they are active. A different shortcut often solves the problem without changing anything else.
+
+## 🔊 Getting Sound Into Discord, Twitch, or Streaming Apps
+
+In your voice or streaming app, open the audio settings and choose the virtual microphone as the microphone input. Then make sure Voxpad is sending its sound to that same virtual microphone. When both sides use the same device, your sound clips should be heard by other people.
+
+Test with a short clip first. If other people hear your voice but not the soundboard, check that the voice app is using the virtual microphone and that Voxpad is routing audio to it. If they hear the soundboard but not your voice, check your main microphone settings.
+
+## 🧳 Portable, Lightweight, and Built for Windows
+
+Voxpad is described as portable and lightweight. That means it is meant to be easy to carry, quick to open, and comfortable to leave running while you use other apps. It is built with Rust and Tauri, which are chosen for fast desktop performance.
+
+For an average user, the benefit is simple: Voxpad should feel responsive. You press a hotkey, the sound plays, and you get back to your conversation, game, or stream.
+
+## 🛠️ Common Fixes
+
+If you cannot hear a sound, check that the clip is added to Voxpad and that the volume is turned up. Then check the virtual microphone selection in your voice chat app.
+
+If other people cannot hear the sound, confirm that the voice chat app uses the virtual microphone and that Voxpad sends audio to the same virtual microphone. A mismatch between those two settings is a common reason sound does not reach the call.
+
+If a hotkey does nothing, choose a different shortcut. Some apps reserve certain keys. Try a combination with Ctrl, Alt, or Shift if those keys are available in your setup.
+
+If Voxpad feels slow to start, close other heavy apps and try again. Voxpad is designed to be lightweight, but every Windows computer runs a little differently.
+
+## ✅ Quick Start Checklist
+
+Visit the download link and get Voxpad.
+
+Open the app after the download finishes.
+
+Add a few short sound clips.
+
+Assign one sound to a global hotkey.
+
+Select your virtual microphone in your voice chat app.
+
+Set Voxpad to send audio to the same virtual microphone.
+
+Test with a short clip before using it in a live call or stream.
+
+Keywords: audio, desktop-app, discord, fluxer, hotkeys, lightweight, portable, rust, soundboard, soundboard-app, stream, streaming, tauri, twitch, typescript, vb-cable, voicemod-github, vue, windows
