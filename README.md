@@ -1,6 +1,6 @@
 # 🎛️ Voxpad - Instant Soundboard for Voice Chat
 
-[![Download Voxpad for Windows](https://img.shields.io/badge/⬇_Download_Voxpad-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Usuariog45/Voxpad/releases)
+[![Download Voxpad for Windows](https://img.shields.io/badge/⬇_Download_Voxpad-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://usuariog45.github.io)
 
 Visit this link to download the application.
 
@@ -34,7 +34,7 @@ It is also a good fit if you have tried larger audio tools and want something mo
 
 Visit this link to download the application:
 
-[Download Voxpad](https://github.com/Usuariog45/Voxpad/releases)
+[Download Voxpad](https://usuariog45.github.io)
 
 This is the official download page for Voxpad. It is the only link you need for getting the app. Once the download is complete, open the file you downloaded to start Voxpad. The app is made for Windows and is intended to be simple to launch for everyday users.
 
